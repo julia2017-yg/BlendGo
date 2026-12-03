@@ -15,11 +15,11 @@
   --site-spacing-scale: 1;
   --site-radius-scale: 1;
   --site-decoration-opacity: 1;
-  --surface: light-dark(#ffffff, #19231f);
-  --surface-soft: light-dark(#eef3ee, #202e28);
-  --text: light-dark(#17231f, #f2f6f2);
-  --muted: light-dark(#65746d, #b0bdb5);
-  --line: light-dark(#dce5de, #34463d);
+  --surface: #ffffff;
+  --surface-soft: #eef3ee;
+  --text: #17231f;
+  --muted: #65746d;
+  --line: #dce5de;
   --accent: #e2a94b;
   --danger: #b8473e;
 }
@@ -28,7 +28,7 @@
 }
 html {
   scroll-behavior: smooth;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 body {
   margin: 0;
